@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/huffcode-github-banner.svg" width="100%" alt="Davi Huffenbaecher - Backend Developer">
+<img src="./assets/huffcode-github-banner.svg?v=2" width="100%" alt="Davi Huffenbaecher - Backend Developer">
 
 <br>
 
@@ -83,9 +83,9 @@ Customer loyalty and rewards management SaaS.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dmarqss&show_icons=true&hide_border=true&bg_color=1C1D1B&title_color=C5A15B&icon_color=C5A15B&text_color=D6D3C9">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=dmarqss&show_icons=true&hide_border=true&bg_color=1C1D1B&title_color=C5A15B&icon_color=C5A15B&text_color=D6D3C9"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dmarqss&layout=compact&hide_border=true&bg_color=1C1D1B&title_color=C5A15B&text_color=D6D3C9">
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dmarqss&layout=compact&hide_border=true&bg_color=1C1D1B&title_color=C5A15B&text_color=D6D3C9"/>
 
 </div>
 
