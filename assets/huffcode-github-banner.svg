@@ -1,98 +1,53 @@
-<svg width="1600" height="440" viewBox="0 0 1600 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1600" y2="440" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#171817"/>
-      <stop offset="0.5" stop-color="#20211F"/>
-      <stop offset="1" stop-color="#141513"/>
+      <stop offset="1" stop-color="#242520"/>
     </linearGradient>
-
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#F4D99A"/>
-      <stop offset="0.5" stop-color="#C5A15B"/>
-      <stop offset="1" stop-color="#82652F"/>
+      <stop stop-color="#F3D99A"/>
+      <stop offset="1" stop-color="#C5A15B"/>
     </linearGradient>
-
     <radialGradient id="glow">
-      <stop stop-color="#C5A15B" stop-opacity="0.15"/>
+      <stop stop-color="#C5A15B" stop-opacity=".16"/>
       <stop offset="1" stop-color="#C5A15B" stop-opacity="0"/>
     </radialGradient>
-
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-
-    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="5"/>
-    </filter>
   </defs>
 
-  <rect width="1600" height="440" rx="28" fill="url(#background)"/>
+  <rect width="1600" height="360" rx="24" fill="url(#bg)"/>
+  <ellipse cx="1320" cy="180" rx="360" ry="280" fill="url(#glow)"/>
 
-  <ellipse cx="1290" cy="210" rx="390" ry="300" fill="url(#glow)"/>
-
-  <!-- Background geometry -->
-  <g opacity="0.12" stroke="#C5A15B">
-    <path d="M1000 0L1450 440"/>
-    <path d="M1100 0L1550 440"/>
-    <path d="M1200 0L1600 400"/>
-    <circle cx="1320" cy="210" r="175"/>
-    <circle cx="1320" cy="210" r="220"/>
+  <g stroke="#C5A15B" stroke-opacity=".12" fill="none">
+    <circle cx="1320" cy="180" r="180"/>
+    <circle cx="1320" cy="180" r="230"/>
+    <path d="M1050 0L1410 360M1150 0L1510 360M1250 0L1600 350"/>
   </g>
 
-  <!-- Neumorphic emblem -->
-  <rect x="1150" y="75" width="340" height="290" rx="48"
-        fill="#1B1C1A"
-        stroke="#30312D"
-        stroke-width="2"/>
+  <text x="100" y="100" fill="#C5A15B"
+        font-family="Arial,sans-serif" font-size="17"
+        letter-spacing="6">HUFFCODE / ENGINEERING</text>
 
-  <rect x="1165" y="90" width="310" height="260" rx="38"
-        stroke="#C5A15B"
-        stroke-opacity="0.22"
-        stroke-width="1.5"/>
+  <text x="100" y="190" fill="#F3F1EC"
+        font-family="Arial,sans-serif" font-size="60"
+        font-weight="bold">DAVI HUFFENBAECHER</text>
 
-  <!-- Abstract H monogram -->
-  <g stroke="url(#gold)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M1245 155V285"/>
-    <path d="M1395 155V285"/>
-    <path d="M1245 220H1395"/>
+  <text x="103" y="240" fill="#C5A15B"
+        font-family="Arial,sans-serif" font-size="23"
+        letter-spacing="5">BACKEND DEVELOPER</text>
+
+  <text x="103" y="290" fill="#92938B"
+        font-family="Arial,sans-serif" font-size="16"
+        letter-spacing="2">ENGINEERING SOFTWARE. BUILDING IDEAS.</text>
+
+  <rect x="103" y="320" width="160" height="3" rx="2" fill="url(#gold)"/>
+
+  <!-- HuffCode logo -->
+  <g transform="translate(1150 45) scale(.58)">
+    <path fill="#e8a93a"
+      d="M176.898867 234.805859 87.616641 266.812695 176.898867 298.594922V326.558789L58.192813 279.952344V253.448438L176.898867 206.729688Z"/>
+    <path fill="#f3f1ec"
+      d="M307.06 257.154492V338.8H274.379335V262.208203Q274.379335 248.619335 270.504824 242.779492Q266.630312 236.939648 257.870546 236.939648Q248.886171 236.939648 243.832460 244.857129Q238.77875 252.774609 238.77875 266.812695V338.8H206.098085V164.053906H238.77875V231.885937Q242.260195 221.441601 250.683046 215.714062Q259.105898 209.986523 271.010195 209.986523Q288.866640 209.986523 297.963320 221.834667Q307.06 233.682812 307.06 257.154492Z"/>
+    <path fill="#e8a93a"
+      d="M335.136171 234.805859V206.729688L453.842226 253.448438V279.952344L335.136171 326.558789V298.594922L424.418398 266.812695Z"/>
   </g>
-
-  <circle cx="1320" cy="220" r="8" fill="#E8CB8C"/>
-  <circle cx="1320" cy="220" r="28" stroke="#C5A15B" stroke-opacity="0.35"/>
-
-  <!-- Main typography -->
-  <text x="105" y="155"
-        fill="#D8B873"
-        font-family="Arial, sans-serif"
-        font-size="17"
-        letter-spacing="7">
-    HUFFCODE / ENGINEERING
-  </text>
-
-  <text x="100" y="245"
-        fill="#F1F0E9"
-        font-family="Arial, sans-serif"
-        font-size="68"
-        font-weight="bold"
-        letter-spacing="1">
-    DAVI HUFFENBAECHER
-  </text>
-
-  <text x="105" y="300"
-        fill="#C5A15B"
-        font-family="Arial, sans-serif"
-        font-size="24"
-        letter-spacing="5">
-    BACKEND DEVELOPER
-  </text>
-
-  <text x="105" y="355"
-        fill="#92938B"
-        font-family="Arial, sans-serif"
-        font-size="17"
-        letter-spacing="2">
-    ENGINEERING SOFTWARE. BUILDING IDEAS.
-  </text>
-
-  <rect x="105" y="385" width="180" height="3" rx="2" fill="url(#gold)"/>
 </svg>
