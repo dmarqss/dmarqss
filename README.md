@@ -73,7 +73,7 @@ Customer loyalty and rewards management SaaS.
 
 `Java` `Spring Boot` `PostgreSQL` `Redis`
 
-<a href="https://github.com/dmarqss">GitHub →</a>
+<a href="https://fidelimais.huffcode.com">Website →</a>
 
 </td>
 </tr>
